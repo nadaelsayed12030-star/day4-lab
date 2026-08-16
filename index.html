@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Day 4 Lab js</title>
+
+    <style>
+body {
+  font-family: sans-serif;
+  padding: 2rem;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+input {
+  padding: 0.5rem;
+  box-sizing: border-box;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  margin: 5px;
+}
+
+form {
+  max-width: 300px;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.error {
+  color: red;
+  font-size: 0.8rem;
+  margin-top: 0.25rem;
+  height: 1rem;
+}
+
+.success {
+  color: rgb(84, 6, 136);
+  font-size: 0.8rem;
+  margin-top: 0.25rem;
+  height: 1rem;
+}
+
+ul {
+  border: 2px solid black;
+  padding: 10px;
+}
+
+li {
+  padding: 10px;
+  margin: 10px;
+}
+
+.done {
+  text-decoration: line-through;
+}
+
+.card {
+  border: 2px solid black;
+  padding: 15px;
+  margin: 10px 0;
+  width: 250px;
+}
+    </style>
+</head>
+
+  <body>
+    <h1>Day 4 Lab js</h1>
+
+    <!-- PROBLEM 1: -->
+    <section>
+      <h2>Problem 1: Dynamic List</h2>
+      <input id="itemInput" type="text" placeholder="Enter an item" />
+      <button id="addBtn">Add</button>
+      <ul id="myList"></ul>
+    </section>
+
+    <!-- PROBLEM 2:  -->
+    <section>
+      <h2>Problem 2: Simple Form Validation</h2>
+
+      <form id="myForm" novalidate>
+        <div class="form-group">
+          <label for="name">Name:</label>
+          <input id="name" type="text" name="name" />
+          <div class="error" id="nameError"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email:</label>
+          <input id="email" type="email" name="email" />
+          <div class="error" id="emailError"></div>
+        </div>
+
+        <div class="success" id="submitted"></div>
+        <button>Submit</button>
+      </form>
+    </section>
+
+    <!-- PROBLEM 3:-->
+    <section>
+      <h2>Problem 3: Color Picker</h2>
+      <button id="redBtn">Red</button>
+      <button id="greenBtn">Green</button>
+      <button id="blueBtn">Blue</button>
+    </section>
+
+    <!-- PROBLEM 4:  -->
+    <section>
+      <h2>Problem 4: Todo List with Delegation</h2>
+      <ul id="todoList">
+        <li>Study JavaScript</li>
+        <li>Do Homework</li>
+        <li>Watch Lecture</li>
+      </ul>
+    </section>
+
+    <!-- PROBLEM 5: -->
+    <section>
+      <h2>Problem 5: Clone Template Card</h2>
+
+      <div id="card" class="card">
+        <h3>My Card</h3>
+        <p>This is a card.</p>
+      </div>
+
+      <button id="cloneBtn">Clone Card</button>
+    </section>
+
+    <script src="test.js"></script>
+  </body>
+</html>
